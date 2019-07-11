@@ -1,13 +1,13 @@
 ## Features
 
 * Voltage Direction Switch
-** 0v to +5v or +5v to 0v
+ * 0v to +5v or +5v to 0v
 * Reversible panel
-** Fader and Jack position is interchangeable, top to bottom
+ * Fader and Jack position is interchangeable, top to bottom
 * Secure, playable panel-mounted fader
-** attached with screws
+ * attached with screws
 * Small case footprint
-** Can easily be placed next to modules as a modulation source or in a row of with multiple Flint Faders.
+ * Can easily be placed next to modules as a modulation source or in a row of with multiple Flint Faders.
 
 ## Specifications
 
