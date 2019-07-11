@@ -6,4 +6,4 @@ This module pairs very well with other modules that have CV inputs with no inter
 
 A donation from each sale will go toward the United Way of Genesee County Flint Water Fund.
 
-This wiki includes <a href="https://github.com/NorthCoastModularCollective/Flint-Fader/wiki/Build-Instructions">instructions to build</a> the North Coast Modular Collective Flint Fader as well as information about the module and ideas for getting the most out of it.
+This wiki includes <a href="https://github.com/NorthCoastModularCollective/Flint-Fader/wiki/Build-Instructions">instructions to build</a> the North Coast Modular Collective Flint Fader as well as <a href="https://github.com/NorthCoastModularCollective/Flint-Fader/wiki/Ideas-for-using-the-Flint-Fader">information about the module</a> and ideas for getting the most out of it.
