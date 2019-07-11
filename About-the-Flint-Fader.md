@@ -20,3 +20,5 @@
 <tr><td>5v Current Draw</td><td>0mA</td></tr>
 </tbody>
 </table>
+
+Hardware shared under the [Creative Commons CC BY-NC-SA (4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode) License. Contour map data available from U.S. Geological Survey, National Geospatial Program.
