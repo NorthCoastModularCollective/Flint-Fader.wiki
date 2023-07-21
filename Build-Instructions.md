@@ -1,6 +1,6 @@
 The North Coast Modular Collective Flint Fader is a straight forward Eurorack SynthDIY module build. 
 
-It does involve a few SMD components and is a good place to get comfortable soldering the small stuff.
+It does involve one SMD component and is a good place to get comfortable soldering the small stuff.
 
 On average, we've found it takes about 30 - 60 minutes to complete.
 
